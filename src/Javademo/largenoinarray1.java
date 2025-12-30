@@ -9,7 +9,7 @@ public class largenoinarray1
 		int []arr= {10,20,30,5,06,54};
 		
 		Arrays.sort(arr);
-		System.out.println("Largest no is :"+ arr[arr.length-5]);
+		System.out.println("Largest no is :"+ arr[arr.length-1]);
 
 		System.out.println("Largest no is :"+ arr[arr.length-4]);
 	}
